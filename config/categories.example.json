@@ -1,0 +1,30 @@
+{
+  "categories": [
+    {
+      "folder_name": "01_Supervisor_and_Research_Meetings",
+      "display_name": "جلسات نظارتی و پژوهشی",
+      "description": "1-on-1 meetings with professors, advisors, or research supervisors"
+    },
+    {
+      "folder_name": "02_Project_and_Team_Meetings",
+      "display_name": "جلسات تیمی و پروژه‌ای",
+      "description": "Project syncs, technical discussions, team standups, and interviews"
+    },
+    {
+      "folder_name": "03_Lectures_and_Workshops",
+      "display_name": "کلاس‌ها، دوره‌ها و کارگاه‌ها",
+      "description": "University lectures, software workshops, tutorials, and training"
+    },
+    {
+      "folder_name": "04_Seminars_and_Events",
+      "display_name": "سمینارها، کنفرانس‌ها و رویدادها",
+      "description": "Talks, Q&A sessions, hackathons, webinars, and conferences"
+    },
+    {
+      "folder_name": "05_Personal_and_Other",
+      "display_name": "گفت‌وگوهای شخصی و متفرقه",
+      "description": "Informal chats, voice memos, networking calls, and other recordings"
+    }
+  ],
+  "duplicates_folder_name": "99_Duplicates"
+}

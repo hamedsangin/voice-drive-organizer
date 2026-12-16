@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets & credentials
+.env
+.env.*
+!.env.example
+*credentials*.json
+*client_secret*.json
+*token*.json
+*service_account*.json
+
+# Audio & personal exports (never commit user recordings or private summaries)
+*.m4a
+*.mp3
+*.wav
+*.ogg
+*.flac
+*.aac
+*.opus
+*.csv
+!tests/**/*.csv
+Voice_Recordings_Summaries/
+
+# OS
+.DS_Store
+Thumbs.db

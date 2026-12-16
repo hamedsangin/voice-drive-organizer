@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voice-drive-organizer"
+version = "0.1.0"
+description = "Cloud-native Google Drive voice recording organizer, AI summarizer, and searchable indexer powered by Gemini and GitHub Actions."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "google-genai>=1.0.0",
+    "google-api-python-client>=2.140.0",
+    "google-auth>=2.32.0",
+    "google-auth-oauthlib>=1.2.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+voice-drive-organizer = "voice_drive_organizer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
